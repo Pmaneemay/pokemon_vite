@@ -1,0 +1,24 @@
+.badge-cyan {
+  background-color: #a7e9f9 !important;
+  color: #222 !important;
+}
+.badge-indigo {
+  background-color: #6c47a6 !important;
+  color: #fff !important;
+}
+.bg-pink {
+  background-color: #ffb6d9 !important;
+  color: #a11562 !important;
+}
+.badge-ice {
+  background-color: #98d8d8 !important;
+  color: #0a3343 !important;
+}
+.badge-dragon {
+  background: linear-gradient(90deg, #6f35fc 60%, #d685ad 100%) !important;
+  color: #fff !important;
+}
+.badge-fairy {
+  background: linear-gradient(90deg, #fceaff 60%, #ee99ac 100%) !important;
+  color: #b3154b !important;
+}
