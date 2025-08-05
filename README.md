@@ -1,7 +1,7 @@
 # Pokémon Vite App
-
-A simple Pokédex web application built with [Vue 3](https://vuejs.org/) and [Vite](https://vitejs.dev/).  
+A simple Pokédex web application built with [Vue 3](https://vuejs.org/) (using the Composition API), [Vite](https://vitejs.dev/), [Pinia](https://pinia.vuejs.org/) for state management, and [Bootstrap 5](https://getbootstrap.com/) for styling.  
 Browse, search, filter, and view detailed stats about Pokémon!
+
 
 ## 🌐 Live Demo
 
