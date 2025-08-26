@@ -1,29 +1,35 @@
-# pokemonPage
+# Pokémon Vite App
+A simple Pokédex web application built with [Vue 3](https://vuejs.org/) (using the Composition API), [Vite](https://vitejs.dev/), [Pinia](https://pinia.vuejs.org/) for state management, and [Bootstrap 5](https://getbootstrap.com/) for styling.  
+Browse, search, filter, and view detailed stats about Pokémon!
 
-This template should help get you started developing with Vue 3 in Vite.
 
-## Recommended IDE Setup
+## 🌐 Live Demo
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+> **[View the app on GitHub Pages](https://pmaneemay.github.io/pokemon_vite/)**
 
-## Customize configuration
+## 🚀 Features
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- Browse a list of 100 Pokémon with images and stats
+- Search Pokémon by name (partial matches)
+- Filter by Pokémon type
+- Sort by ID or name
+- View evolution chains, type effectiveness, and more
+- Edit Pokémon data locally (stored in your browser)
+- Responsive UI and modern design
 
-## Project Setup
+## 🛠️ Project Setup
 
-```sh
+Clone this repository:
+```bash
+git clone https://github.com/Pmaneemay/pokemon_vite.git
+cd pokemon_vite
+```
+Install dependencies:
+```bash
 npm install
 ```
-
-### Compile and Hot-Reload for Development
-
-```sh
+Run the app locally (development):
+```bash
 npm run dev
 ```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+Then open the link shown in your terminal (usually http://localhost:5173).
